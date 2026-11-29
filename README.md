@@ -1,10 +1,10 @@
 ![logo](https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif)
 
 <h1 align="center">Hi 👋, I'm M. Lokesh</h1>
-<h3 align="center">Software Developer | Full-Stack & Mobile App Engineer | Creator of Forge</h3>
+<h3 align="center">Software Developer | Full-Stack & Mobile App Engineer | Creator of Forge Discord & Forge</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=F7B731&center=true&vCenter=true&width=700&lines=Crafting+High-Performance+Mobile+%26+Web+Architectures;Creator+of+Forge+Music+%E2%80%A2+Namma+Forge+%E2%80%A2+Main+Residence;Engineering+Interactive+3D+Spaces+%26+Modern+UI+Systems;Flutter+%E2%80%A2+Dart+%E2%80%A2+Kotlin+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Turning+Visionary+Software+Concepts+into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=F7B731&center=true&vCenter=true&width=700&lines=Crafting+High-Performance+Mobile+%26+Web+Architectures;Creator+of+Forge+Discord+%E2%80%A2+Forge+Music+%E2%80%A2+Namma+Forge;Engineering+Interactive+3D+Spaces+%26+Modern+UI+Systems;Flutter+%E2%80%A2+Dart+%E2%80%A2+Kotlin+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Turning+Visionary+Software+Concepts+into+Reality" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,6 +12,7 @@
   <a href="https://www.instagram.com/_im_lokesh___/" target="_blank"><img src="https://img.shields.io/badge/Instagram-_im_lokesh___-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://lokesh-online-three.vercel.app/pro" target="_blank"><img src="https://img.shields.io/badge/Portfolio-lokesh.studio-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://lokesh12dev.github.io/Forge-Music/player/#/home" target="_blank"><img src="https://img.shields.io/badge/Forge_Music-Live_Demo-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Forge Music" /></a>
+  <a href="https://forge-discord-website.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Forge_Discord-Live_Site-22C55E?style=flat-square&logo=discord&logoColor=white" alt="Forge Discord" /></a>
 </p>
 
 ---
@@ -21,7 +22,7 @@
 ### 👨‍💻 About Me
 
 - 💻 Passionate Software Engineer crafting cross-platform mobile applications, interactive web ecosystems, and modern software architectures.
-- 🚀 Creator & Lead Developer of the **[Forge Music](https://github.com/lokesh12dev/Forge)** ecosystem, **Namma Forge**, and **Main Residence**.
+- 🚀 Creator & Lead Developer of **[Forge Discord](https://github.com/lokesh12dev/forge-discord)**, the **[Forge Music](https://github.com/lokesh12dev/Forge)** ecosystem, **Namma Forge**, and **Main Residence**.
 - 🎨 Focused on creating seamless, accessible, and intuitive user experiences with cutting-edge UI engineering and 3D web spaces.
 - 🛠️ Core tech stack includes **Flutter, Dart, Kotlin, React, Next.js, TypeScript, Tailwind CSS, and Python**.
 - 🌐 Explore my latest projects, live demos, and interactive spaces on my **[Portfolio](https://lokesh-online-three.vercel.app/pro)**.
@@ -33,6 +34,29 @@
 ## 🏆 Featured Projects (Top Tier Showcase)
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://forge-discord-website.vercel.app" target="_blank">
+        <img src="./assets/projects/forge-discord.webp" alt="Forge Discord — self-hosted private chat, voice and streaming" width="100%" />
+      </a>
+      <h3 align="center">⬡ Forge Discord — Self-Hosted Private Chat, Voice &amp; Streaming</h3>
+      <p align="center">
+        <a href="https://forge-discord-website.vercel.app" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Website-forge--discord-22C55E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Website" />
+        </a>
+        <a href="https://github.com/lokesh12dev/forge-discord" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-Open_Source_AGPL--3.0-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.forge-discordapp.mobile&gl=US" target="_blank">
+          <img src="https://img.shields.io/badge/Google_Play-Android_App-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android App" />
+        </a>
+      </p>
+      <p>A private Discord alternative that runs on your own machine. One person hosts the server and everyone else joins with a code, so messages, files and voice never touch anybody else's infrastructure. Channels, threads, E2EE DMs, peer-to-peer voice, screen sharing, Discord history import and a two-way Discord bridge, with no cloud, no telemetry and no paid tier.</p>
+      <p align="center">
+        <code>Node.js</code> • <code>WebRTC</code> • <code>SQLite</code> • <code>Docker</code> • <code>Android</code> • <code>AGPL-3.0</code>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://lokesh12dev.github.io/Forge-Music/player/#/home" target="_blank">
