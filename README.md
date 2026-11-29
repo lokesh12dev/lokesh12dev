@@ -47,8 +47,8 @@
         <a href="https://github.com/lokesh12dev/forge-discord" target="_blank">
           <img src="https://img.shields.io/badge/GitHub-Open_Source_AGPL--3.0-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
-        <a href="https://play.google.com/store/apps/details?id=com.forge-discordapp.mobile&gl=US" target="_blank">
-          <img src="https://img.shields.io/badge/Google_Play-Android_App-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android App" />
+        <a href="https://forge-discord-website.vercel.app/#download" target="_blank">
+          <img src="https://img.shields.io/badge/Self--Hosted-Install-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Self-hosted install" />
         </a>
       </p>
       <p>A private Discord alternative that runs on your own machine. One person hosts the server and everyone else joins with a code, so messages, files and voice never touch anybody else's infrastructure. Channels, threads, E2EE DMs, peer-to-peer voice, screen sharing, Discord history import and a two-way Discord bridge, with no cloud, no telemetry and no paid tier.</p>
