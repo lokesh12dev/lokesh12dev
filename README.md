@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lokesh12dev&label=Profile%20views&color=0e75b6&style=flat-square" alt="lokesh12dev" />
   <a href="https://www.instagram.com/_im_lokesh___/" target="_blank"><img src="https://img.shields.io/badge/Instagram-_im_lokesh___-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://lokesh-online-three.vercel.app/pro" target="_blank"><img src="https://img.shields.io/badge/Portfolio-lokesh.studio-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://theycallmelokesh.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-lokesh.studio-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://lokesh12dev.github.io/Forge-Music/player/#/home" target="_blank"><img src="https://img.shields.io/badge/Forge_Music-Live_Demo-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Forge Music" /></a>
   <a href="https://forge-discord-website.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Forge_Discord-Live_Site-22C55E?style=flat-square&logo=discord&logoColor=white" alt="Forge Discord" /></a>
 </p>
@@ -25,7 +25,7 @@
 - 🚀 Creator & Lead Developer of **[Forge Discord](https://github.com/lokesh12dev/forge-discord)**, the **[Forge Music](https://github.com/lokesh12dev/Forge)** ecosystem, **Namma Forge**, and **Main Residence**.
 - 🎨 Focused on creating seamless, accessible, and intuitive user experiences with cutting-edge UI engineering and 3D web spaces.
 - 🛠️ Core tech stack includes **Flutter, Dart, Kotlin, React, Next.js, TypeScript, Tailwind CSS, and Python**.
-- 🌐 Explore my latest projects, live demos, and interactive spaces on my **[Portfolio](https://lokesh-online-three.vercel.app/pro)**.
+- 🌐 Explore my latest projects, live demos, and interactive spaces on my **[Portfolio](https://theycallmelokesh.vercel.app/)**.
 
 <br/>
 
@@ -77,12 +77,12 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+      <a href="https://theycallmelokesh.vercel.app/" target="_blank">
         <img src="./assets/projects/namma-forge.webp" alt="Namma Forge" width="100%" />
       </a>
       <h3 align="center">🏙️ Namma Forge</h3>
       <p align="center">
-        <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+        <a href="https://theycallmelokesh.vercel.app/" target="_blank">
           <img src="https://img.shields.io/badge/Experience-Open_World_Bengaluru-FFA500?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="Namma Forge" />
         </a>
       </p>
@@ -94,12 +94,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+      <a href="https://theycallmelokesh.vercel.app/" target="_blank">
         <img src="./assets/projects/main-residence.webp" alt="Main Residence" width="100%" />
       </a>
       <h3 align="center">🏛️ Main Residence</h3>
       <p align="center">
-        <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+        <a href="https://theycallmelokesh.vercel.app/" target="_blank">
           <img src="https://img.shields.io/badge/Virtual_Space-3D_Architecture-6366F1?style=for-the-badge&logo=unity&logoColor=white" alt="Main Residence" />
         </a>
       </p>
@@ -141,12 +141,12 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+      <a href="https://theycallmelokesh.vercel.app/" target="_blank">
         <img src="./assets/projects/portfolio.webp" alt="Interactive Developer Portfolio" width="100%" />
       </a>
       <h3 align="center">🌐 Interactive Developer Portfolio</h3>
       <p align="center">
-        <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+        <a href="https://theycallmelokesh.vercel.app/" target="_blank">
           <img src="https://img.shields.io/badge/Live_Site-lokesh.studio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
         </a>
       </p>
@@ -165,7 +165,7 @@
   <a href="https://www.instagram.com/_im_lokesh___/" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_im_lokesh___" height="30" width="40" />
   </a>
-  <a href="https://lokesh-online-three.vercel.app/pro" target="_blank">
+  <a href="https://theycallmelokesh.vercel.app/" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Portfolio / Connect" height="30" width="40" />
   </a>
   <a href="https://github.com/lokesh12dev" target="_blank">
